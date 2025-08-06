@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Flutter Mimarisi",
+    "version": "1.0.0"
+  },
+  "common": {
+    "ok": "Tamam",
+    "cancel": "İptal",
+    "yes": "Evet",
+    "no": "Hayır",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "search": "Ara",
+    "loading": "Yükleniyor...",
+    "retry": "Tekrar Dene",
+    "refresh": "Yenile",
+    "close": "Kapat",
+    "back": "Geri",
+    "next": "İleri",
+    "previous": "Önceki",
+    "done": "Tamam",
+    "submit": "Gönder"
+  },
+  "errors": {
+    "general": "Bir hata oluştu",
+    "network": "Ağ hatası oluştu",
+    "server": "Sunucu hatası oluştu",
+    "cache": "Önbellek hatası oluştu",
+    "validation": "Doğrulama hatası oluştu",
+    "unknown": "Bilinmeyen hata oluştu",
+    "no_internet": "İnternet bağlantısı yok",
+    "timeout": "İstek zaman aşımına uğradı",
+    "unauthorized": "Yetkisiz erişim",
+    "forbidden": "Erişim yasak",
+    "not_found": "Kaynak bulunamadı"
+  },
+  "validation": {
+    "required": "Bu alan zorunludur",
+    "invalid_email": "Geçersiz e-posta formatı",
+    "invalid_phone": "Geçersiz telefon numarası",
+    "password_too_short": "Şifre en az 8 karakter olmalıdır",
+    "passwords_not_match": "Şifreler eşleşmiyor",
+    "min_length": "En az {min} karakter olmalıdır",
+    "max_length": "En fazla {max} karakter olmalıdır"
+  }
+}

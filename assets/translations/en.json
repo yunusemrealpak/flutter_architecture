@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Flutter Architecture",
+    "version": "1.0.0"
+  },
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "no": "No",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "refresh": "Refresh",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "done": "Done",
+    "submit": "Submit"
+  },
+  "errors": {
+    "general": "Something went wrong",
+    "network": "Network error occurred",
+    "server": "Server error occurred",
+    "cache": "Cache error occurred",
+    "validation": "Validation error occurred",
+    "unknown": "Unknown error occurred",
+    "no_internet": "No internet connection",
+    "timeout": "Request timeout",
+    "unauthorized": "Unauthorized access",
+    "forbidden": "Access forbidden",
+    "not_found": "Resource not found"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid_email": "Invalid email format",
+    "invalid_phone": "Invalid phone number",
+    "password_too_short": "Password must be at least 8 characters",
+    "passwords_not_match": "Passwords do not match",
+    "min_length": "Must be at least {min} characters",
+    "max_length": "Must be at most {max} characters"
+  }
+}
